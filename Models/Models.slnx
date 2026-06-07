@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../MVC/MVC.csproj" Id="b91a1504-fc37-4cff-b5dc-8e1fb2a2b6c2" />
+  <Project Path="../WebAPI/WebAPI.csproj" Id="beaff0e8-0f49-498b-b417-d519b1d35b11" />
+  <Project Path="Models.csproj" />
+</Solution>

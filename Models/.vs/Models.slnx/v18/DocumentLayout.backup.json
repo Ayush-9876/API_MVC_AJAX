@@ -1,0 +1,260 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\Models\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BEAFF0E8-0F49-498B-B417-D519B1D35B11}|..\\WebAPI\\WebAPI.csproj|c:\\users\\mishr\\desktop\\project\\api_mvc\\webapi\\controllers\\employeeapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEAFF0E8-0F49-498B-B417-D519B1D35B11}|..\\WebAPI\\WebAPI.csproj|c:\\users\\mishr\\desktop\\project\\api_mvc\\webapi\\repository\\employeeinterfaceimplement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEAFF0E8-0F49-498B-B417-D519B1D35B11}|..\\WebAPI\\WebAPI.csproj|c:\\users\\mishr\\desktop\\project\\api_mvc\\webapi\\repository\\employeeinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B91A1504-FC37-4CFF-B5DC-8E1FB2A2B6C2}|..\\MVC\\MVC.csproj|c:\\users\\mishr\\desktop\\project\\api_mvc\\mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B91A1504-FC37-4CFF-B5DC-8E1FB2A2B6C2}|..\\MVC\\MVC.csproj|c:\\users\\mishr\\desktop\\project\\api_mvc\\mvc\\views\\home\\getalldata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B91A1504-FC37-4CFF-B5DC-8E1FB2A2B6C2}|..\\MVC\\MVC.csproj|c:\\users\\mishr\\desktop\\project\\api_mvc\\mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B9DE300-0B0C-C0E7-4E5F-9E7D5246473F}|Models.csproj|c:\\users\\mishr\\desktop\\project\\api_mvc\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B9DE300-0B0C-C0E7-4E5F-9E7D5246473F}|Models.csproj|solutionrelative:employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B91A1504-FC37-4CFF-B5DC-8E1FB2A2B6C2}|..\\MVC\\MVC.csproj|c:\\users\\mishr\\desktop\\project\\api_mvc\\mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEAFF0E8-0F49-498B-B417-D519B1D35B11}|..\\WebAPI\\WebAPI.csproj|c:\\users\\mishr\\desktop\\project\\api_mvc\\webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B91A1504-FC37-4CFF-B5DC-8E1FB2A2B6C2}|..\\MVC\\MVC.csproj|c:\\users\\mishr\\desktop\\project\\api_mvc\\mvc\\mvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEAFF0E8-0F49-498B-B417-D519B1D35B11}|..\\WebAPI\\WebAPI.csproj|c:\\users\\mishr\\desktop\\project\\api_mvc\\webapi\\data\\sqlcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEAFF0E8-0F49-498B-B417-D519B1D35B11}|..\\WebAPI\\WebAPI.csproj|c:\\users\\mishr\\desktop\\project\\api_mvc\\webapi\\webapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEAFF0E8-0F49-498B-B417-D519B1D35B11}|..\\WebAPI\\WebAPI.csproj|c:\\users\\mishr\\desktop\\project\\api_mvc\\webapi\\webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEAFF0E8-0F49-498B-B417-D519B1D35B11}|..\\WebAPI\\WebAPI.csproj|c:\\users\\mishr\\desktop\\project\\api_mvc\\webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\WebAPI\\Migrations\\20260607094959_s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeInterface.cs",
+              "DocumentMoniker": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\WebAPI\\Repository\\EmployeeInterface.cs",
+              "RelativeDocumentMoniker": "..\\WebAPI\\Repository\\EmployeeInterface.cs",
+              "ToolTip": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\WebAPI\\Repository\\EmployeeInterface.cs",
+              "RelativeToolTip": "..\\WebAPI\\Repository\\EmployeeInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T10:03:46.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Employee.cs",
+              "ToolTip": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\Models\\Employee.cs",
+              "RelativeToolTip": "Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:10:20.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MVC",
+              "DocumentMoniker": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\MVC\\MVC.csproj",
+              "RelativeDocumentMoniker": "..\\MVC\\MVC.csproj",
+              "ToolTip": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\MVC\\MVC.csproj",
+              "RelativeToolTip": "..\\MVC\\MVC.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-07T11:03:42.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "..\\WebAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\WebAPI\\Program.cs",
+              "RelativeToolTip": "..\\WebAPI\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T09:22:52.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\MVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "..\\MVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\MVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "..\\MVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:05:27.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\MVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\MVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\MVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "..\\MVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T11:13:20.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeAPIController.cs",
+              "DocumentMoniker": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\WebAPI\\Controllers\\EmployeeAPIController.cs",
+              "RelativeDocumentMoniker": "..\\WebAPI\\Controllers\\EmployeeAPIController.cs",
+              "ToolTip": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\WebAPI\\Controllers\\EmployeeAPIController.cs*",
+              "RelativeToolTip": "..\\WebAPI\\Controllers\\EmployeeAPIController.cs*",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAkwDEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T10:14:41.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "getalldata.cshtml",
+              "DocumentMoniker": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\MVC\\Views\\Home\\getalldata.cshtml",
+              "RelativeDocumentMoniker": "..\\MVC\\Views\\Home\\getalldata.cshtml",
+              "ToolTip": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\MVC\\Views\\Home\\getalldata.cshtml",
+              "RelativeToolTip": "..\\MVC\\Views\\Home\\getalldata.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T14:41:06.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeInterfaceImplement.cs",
+              "DocumentMoniker": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\WebAPI\\Repository\\EmployeeInterfaceImplement.cs",
+              "RelativeDocumentMoniker": "..\\WebAPI\\Repository\\EmployeeInterfaceImplement.cs",
+              "ToolTip": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\WebAPI\\Repository\\EmployeeInterfaceImplement.cs",
+              "RelativeToolTip": "..\\WebAPI\\Repository\\EmployeeInterfaceImplement.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T10:06:49.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\MVC\\Program.cs",
+              "RelativeDocumentMoniker": "..\\MVC\\Program.cs",
+              "ToolTip": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\MVC\\Program.cs",
+              "RelativeToolTip": "..\\MVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:01:34.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20260607094959_s.cs",
+              "DocumentMoniker": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\WebAPI\\Migrations\\20260607094959_s.cs",
+              "RelativeDocumentMoniker": "..\\WebAPI\\Migrations\\20260607094959_s.cs",
+              "ToolTip": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\WebAPI\\Migrations\\20260607094959_s.cs",
+              "RelativeToolTip": "..\\WebAPI\\Migrations\\20260607094959_s.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T09:50:00.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WebAPI",
+              "DocumentMoniker": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\WebAPI\\WebAPI.csproj",
+              "RelativeDocumentMoniker": "..\\WebAPI\\WebAPI.csproj",
+              "ToolTip": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\WebAPI\\WebAPI.csproj",
+              "RelativeToolTip": "..\\WebAPI\\WebAPI.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-07T09:44:26.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\WebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\WebAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\WebAPI\\appsettings.json",
+              "RelativeToolTip": "..\\WebAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-07T09:21:36.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "sqlcontext.cs",
+              "DocumentMoniker": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\WebAPI\\Data\\sqlcontext.cs",
+              "RelativeDocumentMoniker": "..\\WebAPI\\Data\\sqlcontext.cs",
+              "ToolTip": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\WebAPI\\Data\\sqlcontext.cs",
+              "RelativeToolTip": "..\\WebAPI\\Data\\sqlcontext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T08:49:49.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WebAPI",
+              "DocumentMoniker": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\WebAPI\\WebAPI.csproj",
+              "RelativeDocumentMoniker": "..\\WebAPI\\WebAPI.csproj",
+              "ToolTip": "C:\\Users\\mishr\\Desktop\\Project\\API_MVC\\WebAPI\\WebAPI.csproj",
+              "RelativeToolTip": "..\\WebAPI\\WebAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-07T08:45:36.278Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

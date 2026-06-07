@@ -1,0 +1,44 @@
+[
+  {
+    "ContainingType": "WebAPI.Controllers.EmployeeAPIController",
+    "Method": "GetemployeebyId",
+    "RelativePath": "api/EmployeeAPI/{Id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebAPI.Controllers.EmployeeAPIController",
+    "Method": "Createemployee",
+    "RelativePath": "api/EmployeeAPI/Createemployee",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employee",
+        "Type": "Models.Employee",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebAPI.Controllers.EmployeeAPIController",
+    "Method": "GetAllemployee",
+    "RelativePath": "api/EmployeeAPI/GetAllemployee",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

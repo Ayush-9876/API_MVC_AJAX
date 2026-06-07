@@ -1,0 +1,37 @@
+﻿@model List<Models.Employee>
+
+<h2>Employee List</h2>
+
+<table style="width:100%" class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Mail</th>
+            <th>Joining Date</th>
+            <th>Gender</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var emp in Model)
+        {
+            <tr>
+                <td>@emp.Id</td>
+                <td>@emp.Name</td>
+                <td>@emp.mail</td>
+                <td>@emp.joiningdate.ToString("dd-MMM-yyyy")</td>
+                <td>@emp.gender</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+
+<style>
+
+    table, th, td {
+        border: 1px solid black;
+        border-collapse: collapse; /* double borders हटाने के लिए */
+        padding: 8px;
+    }
+</style>
